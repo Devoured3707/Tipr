@@ -79,7 +79,7 @@ We may update this Privacy Policy from time to time. When we do, we will update 
 If you have any questions about this Privacy Policy, please contact:
 
 **Andrew Willits**
-[your@email.com]
+willitsandrew@gmail.com
 
 ---
 
